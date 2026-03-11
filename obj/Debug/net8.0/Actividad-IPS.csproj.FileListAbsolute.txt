@@ -1,0 +1,14 @@
+C:\Users\SENA\Desktop\Actividad-IPS\obj\Debug\net8.0\Actividad-IPS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SENA\Desktop\Actividad-IPS\obj\Debug\net8.0\Actividad-IPS.AssemblyInfoInputs.cache
+C:\Users\SENA\Desktop\Actividad-IPS\obj\Debug\net8.0\Actividad-IPS.AssemblyInfo.cs
+C:\Users\SENA\Desktop\Actividad-IPS\obj\Debug\net8.0\Actividad-IPS.csproj.CoreCompileInputs.cache
+C:\Users\SENA\Desktop\Actividad-IPS\bin\Debug\net8.0\Actividad_IPS.exe
+C:\Users\SENA\Desktop\Actividad-IPS\bin\Debug\net8.0\Actividad_IPS.deps.json
+C:\Users\SENA\Desktop\Actividad-IPS\bin\Debug\net8.0\Actividad_IPS.runtimeconfig.json
+C:\Users\SENA\Desktop\Actividad-IPS\bin\Debug\net8.0\Actividad_IPS.dll
+C:\Users\SENA\Desktop\Actividad-IPS\bin\Debug\net8.0\Actividad_IPS.pdb
+C:\Users\SENA\Desktop\Actividad-IPS\obj\Debug\net8.0\Actividad_IPS.dll
+C:\Users\SENA\Desktop\Actividad-IPS\obj\Debug\net8.0\refint\Actividad_IPS.dll
+C:\Users\SENA\Desktop\Actividad-IPS\obj\Debug\net8.0\Actividad_IPS.pdb
+C:\Users\SENA\Desktop\Actividad-IPS\obj\Debug\net8.0\Actividad-IPS.genruntimeconfig.cache
+C:\Users\SENA\Desktop\Actividad-IPS\obj\Debug\net8.0\ref\Actividad_IPS.dll
